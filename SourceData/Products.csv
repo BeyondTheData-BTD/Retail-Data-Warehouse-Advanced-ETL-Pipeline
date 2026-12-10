@@ -1,0 +1,24 @@
+﻿ProductID,ProductName,Category,Brand,UnitPrice,CostPrice,StockQuantity,IsActive,ModifiedDate
+301,Wireless Mouse,Electronics,LogiTech,25.00,14.00,120,1,2026-01-05 09:00:00
+302,Mechanical Keyboard,Electronics,KeyPro,80.00,52.00,65,1,2026-01-06 09:30:00
+303,Notebook A5,Stationery,PaperCo,15.50,7.20,300,1,2026-01-07 10:00:00
+304,Office Chair,Furniture,ComfortPlus,120.00,82.00,40,1,2026-01-08 10:30:00
+305,Desk Lamp,Home,BrightLite,45.00,25.00,85,1,2026-01-09 11:00:00
+306,USB-C Hub,Electronics,ConnectIt,60.00,35.00,55,1,2026-01-10 11:30:00
+307,Water Bottle,Accessories,HydroGo,35.00,18.00,150,1,2026-01-11 12:00:00
+308,Monitor Stand,Electronics,DeskMate,32.00,17.00,70,1,2026-01-12 12:30:00
+309,Ballpoint Pen Set,Stationery,WriteWell,8.50,3.00,500,1,2026-01-13 13:00:00
+310,Travel Mug,Accessories,HydroGo,22.00,11.00,95,1,2026-01-14 13:30:00
+311,Desk Organizer,Office,PaperCo,18.00,8.50,110,1,2026-01-15 14:00:00
+312,Bluetooth Speaker,Electronics,SoundMax,75.00,46.00,35,1,2026-01-16 14:30:00
+313,Office Desk,Furniture,ComfortPlus,210.00,145.00,18,1,2026-01-17 15:00:00
+314,Sticky Notes,Stationery,WriteWell,4.50,1.50,600,1,2026-01-18 15:30:00
+315,Webcam HD,Electronics,VisionTech,55.00,31.00,42,1,2026-01-19 16:00:00
+316,Wireless Mouse,Electronics,LogiTech,25.00,14.00,120,1,2026-01-05 09:00:00
+317,USB-C Cable,Electronics,ConnectIt,not-a-price,5.00,200,1,2026-01-20 09:00:00
+318,Premium Headphones,Electronics,SoundMax,-89.00,50.00,25,1,2026-01-21 09:30:00
+319,Notebook B5,Stationery,PaperCo,12.00,6.00,-10,1,2026-01-22 10:00:00
+320,Smart Watch,Electronics,TimeTech,150.00,95.00,30,yes,2026-01-23 10:30:00
+321,Desk Mat,Office,DeskMate,19.00,9.00,75,1,bad-date
+322,,Home,BrightLite,29.00,13.00,60,1,2026-01-25 11:30:00
+323,Portable SSD,Electronics,StoreFast,99.00,68.00,20,1,2026-01-26 12:00:00
