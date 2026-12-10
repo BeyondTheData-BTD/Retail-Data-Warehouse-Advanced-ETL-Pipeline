@@ -1,0 +1,2853 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/10/2026 2:04:27 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="ASSHOLE"
+  DTS:CreatorName="ASSHOLE\binahayat"
+  DTS:DTSID="{8F240306-C16E-4DAA-9D13-B4CE6E06F580}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="3072"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionBuild="14"
+  DTS:VersionGUID="{738642E7-3078-4D37-B0BA-89E28AC81D03}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[FFCM_Sales]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{B0978CF5-B48A-4A1E-BA59-A08C2568904F}"
+      DTS:ObjectName="FFCM_Sales">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="3072"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\Users\binahayat\Desktop\Data Analyst\SQL\SSIS\RetailDataWarehouseETL\SourceData_02\Sales.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="SaleID"
+              DTS:DTSID="{453036E5-1FA8-4529-B567-1083A7B12A68}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CustomerID"
+              DTS:DTSID="{3F52D189-D4F1-40B0-8687-FD1249142866}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ProductID"
+              DTS:DTSID="{DBD86FDE-4DA7-4B64-AFE3-13BD5DDC58AA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="SaleDate"
+              DTS:DTSID="{415413F1-33D3-4A83-8A32-D021EDFC1255}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Quantity"
+              DTS:DTSID="{34EE7ED2-7F23-46E9-B0AC-4B54294E5AD0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="UnitPrice"
+              DTS:DTSID="{CECC299F-B175-4298-B4F3-C8C77EC2F9CF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Discount"
+              DTS:DTSID="{6C34051A-3DEA-442A-B6E9-CDC975435B25}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PaymentMethod"
+              DTS:DTSID="{BE49CC4B-24C7-4BDC-9285-D7B20B6C357A}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{8F2AFFBF-6BF4-4311-BB83-7173FA349CAD}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="3072"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\Users\binahayat\Desktop\Data Analyst\SQL\SSIS\RetailDataWarehouseETL\SourceData_02\Sales.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="SaleID"
+              DTS:DTSID="{42074596-00A9-4C88-B736-D38B14690443}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CustomerID"
+              DTS:DTSID="{8BF9094C-E03E-48E9-8456-21144C29D9F6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="ProductID"
+              DTS:DTSID="{D5CC15E8-8E4C-4B17-ABB4-B74ECC6275C4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="SaleDate"
+              DTS:DTSID="{70CEFE83-63B0-4B8A-9337-83B14026D50E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Quantity"
+              DTS:DTSID="{19396FB8-7E15-4BCD-8808-FF79B8B69809}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="UnitPrice"
+              DTS:DTSID="{B4B03469-F532-4728-BE50-84345AF9399D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Discount"
+              DTS:DTSID="{80B2923B-4914-4CD5-B8DC-9C15E35F81A0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PaymentMethod"
+              DTS:DTSID="{485D8114-AF64-4A30-951D-AB6213D6959D}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{46926DDD-59B0-4E3F-A172-462CE38B7CC6}"
+      DTS:ObjectName="localhost.Retail_StagingDB">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=Retail_StagingDB;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package1-{46926DDD-59B0-4E3F-A172-462CE38B7CC6}localhost.Retail_StagingDB;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DFT_Load_Sales_To_RawStaging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{B3FA7078-D739-4FB7-B011-CB7CA1D11851}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT_Load_Sales_To_RawStaging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Data Conversion"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[SaleID]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="SaleID"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleID]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[CustomerID]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="CustomerID"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[CustomerID]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[ProductID]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="ProductID"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[ProductID]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[SaleDate]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="SaleDate"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleDate]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[Quantity]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Quantity"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Quantity]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[UnitPrice]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="UnitPrice"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[UnitPrice]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[Discount]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Discount"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Discount]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[PaymentMethod]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="PaymentMethod"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[PaymentMethod]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input].Columns[SourceFileName]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="SourceFileName"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Output].Columns[SourceFileName]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SaleID_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SaleID_Converted]"
+                      name="SaleID_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[CustomerID_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[CustomerID_Converted]"
+                      name="CustomerID_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[CustomerID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[ProductID_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[ProductID_Converted]"
+                      name="ProductID_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[ProductID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SaleDate_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SaleDate_Converted]"
+                      name="SaleDate_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleDate]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[Quantity_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[Quantity_Converted]"
+                      name="Quantity_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Quantity]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[UnitPrice_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[UnitPrice_Converted]"
+                      name="UnitPrice_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[UnitPrice]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[Discount_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[Discount_Converted]"
+                      name="Discount_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Discount]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[PaymentMethod_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[PaymentMethod_Converted]"
+                      name="PaymentMethod_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[PaymentMethod]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SourceFileName_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="255"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SourceFileName_Converted]"
+                      name="SourceFileName_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Output].Columns[SourceFileName]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Output].Columns[SourceFileName]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      length="255"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Output].Columns[SourceFileName]"
+                      name="SourceFileName"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_WSTR,255)"Sales.csv"</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_WSTR,255)"Sales.csv"</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="3072"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[FFCM_Sales]"
+                  connectionManagerRefId="Package.ConnectionManagers[FFCM_Sales]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleID]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[SaleID]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleID]"
+                      name="SaleID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[CustomerID]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[CustomerID]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[CustomerID]"
+                      name="CustomerID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[ProductID]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ProductID]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[ProductID]"
+                      name="ProductID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleDate]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[SaleDate]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[SaleDate]"
+                      name="SaleDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Quantity]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Quantity]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Quantity]"
+                      name="Quantity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[UnitPrice]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[UnitPrice]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[UnitPrice]"
+                      name="UnitPrice"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Discount]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Discount]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[Discount]"
+                      name="Discount"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[PaymentMethod]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[PaymentMethod]"
+                      length="50"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].Columns[PaymentMethod]"
+                      name="PaymentMethod"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[SaleID]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="SaleID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[CustomerID]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ProductID]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[SaleDate]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="SaleDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Quantity]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[UnitPrice]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="UnitPrice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Discount]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Discount" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[PaymentMethod]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="PaymentMethod" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[Stg_Sales_Raw]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[SaleID_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="SaleID_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleID]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SaleID_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[CustomerID_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="CustomerID_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[CustomerID_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[ProductID_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="ProductID_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[ProductID_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[SaleDate_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="SaleDate_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SaleDate_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Quantity_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Quantity_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[Quantity_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[UnitPrice_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="UnitPrice_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[UnitPrice]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[UnitPrice_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Discount_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Discount_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Discount]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[Discount_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[PaymentMethod_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="PaymentMethod_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PaymentMethod]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[PaymentMethod_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[SourceFileName_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="SourceFileName_Converted"
+                      externalMetadataColumnId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SourceFileName]"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output].Columns[SourceFileName_Converted]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[StagingRowID]"
+                      dataType="i8"
+                      name="StagingRowID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="SaleID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                      dataType="wstr"
+                      length="4000"
+                      name="SaleDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      dataType="wstr"
+                      length="4000"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[UnitPrice]"
+                      dataType="wstr"
+                      length="4000"
+                      name="UnitPrice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Discount]"
+                      dataType="wstr"
+                      length="4000"
+                      name="Discount" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PaymentMethod]"
+                      dataType="wstr"
+                      length="4000"
+                      name="PaymentMethod" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SourceFileName]"
+                      dataType="wstr"
+                      length="260"
+                      name="SourceFileName" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[LoadDateTime]"
+                      dataType="dbTimeStamp2"
+                      name="LoadDateTime"
+                      scale="7" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT_Load_Sales_To_RawStaging.Paths[Data Conversion Output]"
+              endId="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Data Conversion Output"
+              startId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\DFT_Load_Sales_To_RawStaging.Paths[Derived Column Output]"
+              endId="Package\DFT_Load_Sales_To_RawStaging\Data Conversion.Inputs[Data Conversion Input]"
+              name="Derived Column Output"
+              startId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT_Load_Sales_To_RawStaging.Paths[Flat File Source Output]"
+              endId="Package\DFT_Load_Sales_To_RawStaging\Derived Column.Inputs[Derived Column Input]"
+              name="Flat File Source Output"
+              startId="Package\DFT_Load_Sales_To_RawStaging\Flat File Source.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\DFT_Validate_And_Process_Sales"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{696567DB-20EA-47B5-9773-13B64DC6FAF6}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT_Validate_And_Process_Sales"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT_Validate_And_Process_Sales\Conditional Split"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Conditional Split"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input].Columns[RejectionReason]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="143"
+                      cachedName="RejectionReason"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[ValidSales]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="ValidSales"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">[ISNULL](#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]})</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">ISNULL(RejectionReason)</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[RejectedSales]"
+                  description="Output 2 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="RejectedSales"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">![ISNULL](#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]})</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">!ISNULL(RejectionReason)</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">1</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[Conditional Split Default Output]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Conditional Split Default Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Validate_And_Process_Sales\Data Conversion"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Data Conversion"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[SaleID]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="SaleID"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[CustomerID]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="CustomerID"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[CustomerID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[ProductID]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="ProductID"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[ProductID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[SaleDate]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="SaleDate"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleDate]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[Quantity]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="Quantity"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Quantity]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[UnitPrice]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="UnitPrice"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[UnitPrice]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input].Columns[Discount]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="Discount"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Discount]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[SaleID_Converted]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[SaleID_Converted]"
+                      name="SaleID_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[CustomerID_Converted]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[CustomerID_Converted]"
+                      name="CustomerID_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[CustomerID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[ProductID_Converted]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[ProductID_Converted]"
+                      name="ProductID_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[ProductID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[SaleDate_Converted]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[SaleDate_Converted]"
+                      name="SaleDate_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleDate]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[Quantity_Converted]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[Quantity_Converted]"
+                      name="Quantity_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Quantity]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[UnitPrice_Converted]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[UnitPrice_Converted]"
+                      name="UnitPrice_Converted"
+                      precision="18"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[UnitPrice]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[Discount_Converted]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[Discount_Converted]"
+                      name="Discount_Converted"
+                      precision="5"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Discount]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Data Conversion 1"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Inputs[Data Conversion Input].Columns[RejectionReason]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="143"
+                      cachedName="RejectionReason"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Output].Columns[RejectionReason_Converted]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="143"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Output].Columns[RejectionReason_Converted]"
+                      name="RejectionReason_Converted"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[stg].[Sales]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[PaymentMethod]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="PaymentMethod"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PaymentMethod]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[PaymentMethod]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[SaleID_Converted]"
+                      cachedDataType="i4"
+                      cachedName="SaleID_Converted"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[SaleID_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[CustomerID_Converted]"
+                      cachedDataType="i4"
+                      cachedName="CustomerID_Converted"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[CustomerID_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[ProductID_Converted]"
+                      cachedDataType="i4"
+                      cachedName="ProductID_Converted"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[ProductID_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[SaleDate_Converted]"
+                      cachedDataType="dbDate"
+                      cachedName="SaleDate_Converted"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[SaleDate_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Quantity_Converted]"
+                      cachedDataType="i4"
+                      cachedName="Quantity_Converted"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[Quantity_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[UnitPrice_Converted]"
+                      cachedDataType="numeric"
+                      cachedName="UnitPrice_Converted"
+                      cachedPrecision="18"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[UnitPrice]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[UnitPrice_Converted]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Discount_Converted]"
+                      cachedDataType="numeric"
+                      cachedName="Discount_Converted"
+                      cachedPrecision="5"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Discount]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output].Columns[Discount_Converted]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleID]"
+                      dataType="i4"
+                      name="SaleID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      dataType="i4"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      dataType="i4"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                      dataType="dbTimeStamp2"
+                      name="SaleDate"
+                      scale="7" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      dataType="i4"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[UnitPrice]"
+                      dataType="numeric"
+                      name="UnitPrice"
+                      precision="18"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Discount]"
+                      dataType="numeric"
+                      name="Discount"
+                      precision="5"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PaymentMethod]"
+                      dataType="wstr"
+                      length="50"
+                      name="PaymentMethod" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination 1"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dq].[RejectedSales]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[SourceStagingRowID]"
+                      cachedDataType="i8"
+                      cachedName="SourceStagingRowID"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SourceStagingRowID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceStagingRowID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[SaleID]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="SaleID"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SaleID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[CustomerID]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="CustomerID"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[CustomerID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[ProductID]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="ProductID"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[ProductID]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[SaleDate]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="SaleDate"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleDate]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[Quantity]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="Quantity"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Quantity]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[UnitPrice]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="UnitPrice"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[UnitPrice]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[UnitPrice]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[Discount]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="Discount"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[Discount]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Discount]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[PaymentMethod]"
+                      cachedDataType="wstr"
+                      cachedLength="4000"
+                      cachedName="PaymentMethod"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[PaymentMethod]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[PaymentMethod]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[SourceFileName]"
+                      cachedDataType="wstr"
+                      cachedLength="260"
+                      cachedName="SourceFileName"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SourceFileName]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceFileName]" />
+                    <inputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].Columns[RejectionReason_Converted]"
+                      cachedDataType="wstr"
+                      cachedLength="143"
+                      cachedName="RejectionReason_Converted"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[RejectionReason]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Output].Columns[RejectionReason_Converted]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[RejectionID]"
+                      dataType="i8"
+                      name="RejectionID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SourceStagingRowID]"
+                      dataType="i8"
+                      name="SourceStagingRowID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SaleID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="SaleID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[ProductID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SaleDate]"
+                      dataType="wstr"
+                      length="4000"
+                      name="SaleDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      dataType="wstr"
+                      length="4000"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[UnitPrice]"
+                      dataType="wstr"
+                      length="4000"
+                      name="UnitPrice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[Discount]"
+                      dataType="wstr"
+                      length="4000"
+                      name="Discount" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[PaymentMethod]"
+                      dataType="wstr"
+                      length="4000"
+                      name="PaymentMethod" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[SourceFileName]"
+                      dataType="wstr"
+                      length="260"
+                      name="SourceFileName" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[RejectionReason]"
+                      dataType="wstr"
+                      length="1000"
+                      name="RejectionReason" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input].ExternalColumns[RejectedDateTime]"
+                      dataType="dbTimeStamp2"
+                      name="RejectedDateTime"
+                      scale="7" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="OLE DB Source"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset"></property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT
+    StagingRowID AS SourceStagingRowID,
+    SaleID,
+    CustomerID,
+    ProductID,
+    SaleDate,
+    Quantity,
+    UnitPrice,
+    Discount,
+    PaymentMethod,
+    SourceFileName,
+
+    NULLIF(
+        CONCAT(
+            CASE WHEN TRY_CONVERT(INT, SaleID) IS NULL
+                THEN 'InvalidSaleID; ' ELSE '' END,
+
+            CASE WHEN TRY_CONVERT(INT, CustomerID) IS NULL
+                      OR NOT EXISTS (
+                          SELECT 1
+                          FROM stg.Customers c
+                          WHERE c.CustomerID = TRY_CONVERT(INT, Stg_Sales_Raw.CustomerID)
+                      )
+                THEN 'InvalidCustomerID; ' ELSE '' END,
+
+            CASE WHEN TRY_CONVERT(INT, ProductID) IS NULL
+                      OR NOT EXISTS (
+                          SELECT 1
+                          FROM stg.Products p
+                          WHERE p.ProductID = TRY_CONVERT(INT, Stg_Sales_Raw.ProductID)
+                      )
+                THEN 'InvalidProductID; ' ELSE '' END,
+
+            CASE WHEN TRY_CONVERT(DATETIME2, SaleDate) IS NULL
+                THEN 'InvalidSaleDate; ' ELSE '' END,
+
+            CASE WHEN TRY_CONVERT(INT, Quantity) IS NULL
+                      OR TRY_CONVERT(INT, Quantity) &lt;= 0
+                THEN 'InvalidQuantity; ' ELSE '' END,
+
+            CASE WHEN TRY_CONVERT(DECIMAL(18,2), UnitPrice) IS NULL
+                      OR TRY_CONVERT(DECIMAL(18,2), UnitPrice) &lt;= 0
+                THEN 'InvalidUnitPrice; ' ELSE '' END,
+
+            CASE WHEN TRY_CONVERT(DECIMAL(5,2), Discount) IS NULL
+                      OR TRY_CONVERT(DECIMAL(5,2), Discount) &lt; 0
+                      OR TRY_CONVERT(DECIMAL(5,2), Discount) &gt; 1
+                THEN 'InvalidDiscount; ' ELSE '' END,
+
+            CASE WHEN PaymentMethod NOT IN ('Cash', 'Card', 'Online')
+                      OR PaymentMethod IS NULL
+                THEN 'InvalidPaymentMethod; ' ELSE '' END
+        ),
+        ''
+    ) AS RejectionReason
+
+FROM dbo.Stg_Sales_Raw;</property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">2</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.Retail_StagingDB]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceStagingRowID]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SourceStagingRowID]"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceStagingRowID]"
+                      name="SourceStagingRowID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleID]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SaleID]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleID]"
+                      name="SaleID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[CustomerID]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[CustomerID]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[CustomerID]"
+                      name="CustomerID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[ProductID]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[ProductID]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[ProductID]"
+                      name="ProductID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleDate]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SaleDate]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SaleDate]"
+                      name="SaleDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Quantity]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Quantity]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Quantity]"
+                      name="Quantity"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[UnitPrice]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[UnitPrice]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[UnitPrice]"
+                      name="UnitPrice"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Discount]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Discount]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[Discount]"
+                      name="Discount"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[PaymentMethod]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[PaymentMethod]"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[PaymentMethod]"
+                      name="PaymentMethod"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceFileName]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SourceFileName]"
+                      length="260"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[SourceFileName]"
+                      name="SourceFileName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[RejectionReason]"
+                      length="143"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].Columns[RejectionReason]"
+                      name="RejectionReason"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SourceStagingRowID]"
+                      dataType="i8"
+                      name="SourceStagingRowID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SaleID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="SaleID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[CustomerID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[ProductID]"
+                      dataType="wstr"
+                      length="4000"
+                      name="ProductID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SaleDate]"
+                      dataType="wstr"
+                      length="4000"
+                      name="SaleDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Quantity]"
+                      dataType="wstr"
+                      length="4000"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[UnitPrice]"
+                      dataType="wstr"
+                      length="4000"
+                      name="UnitPrice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Discount]"
+                      dataType="wstr"
+                      length="4000"
+                      name="Discount" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[PaymentMethod]"
+                      dataType="wstr"
+                      length="4000"
+                      name="PaymentMethod" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[SourceFileName]"
+                      dataType="wstr"
+                      length="260"
+                      name="SourceFileName" />
+                    <externalMetadataColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[RejectionReason]"
+                      codePage="1252"
+                      dataType="str"
+                      length="143"
+                      name="RejectionReason" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SourceStagingRowID]"
+                      dataType="i8"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SourceStagingRowID]"
+                      name="SourceStagingRowID" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SaleID]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SaleID]"
+                      name="SaleID" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[CustomerID]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[CustomerID]"
+                      name="CustomerID" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ProductID]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ProductID]"
+                      name="ProductID" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SaleDate]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SaleDate]"
+                      name="SaleDate" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Quantity]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Quantity]"
+                      name="Quantity" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[UnitPrice]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[UnitPrice]"
+                      name="UnitPrice" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Discount]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[Discount]"
+                      name="Discount" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[PaymentMethod]"
+                      dataType="wstr"
+                      length="4000"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[PaymentMethod]"
+                      name="PaymentMethod" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SourceFileName]"
+                      dataType="wstr"
+                      length="260"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[SourceFileName]"
+                      name="SourceFileName" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[RejectionReason]"
+                      codePage="1252"
+                      dataType="str"
+                      length="143"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[RejectionReason]"
+                      name="RejectionReason" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT_Validate_And_Process_Sales.Paths[Data Conversion Output]"
+              endId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Data Conversion Output"
+              startId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\DFT_Validate_And_Process_Sales.Paths[Data Conversion Output1]"
+              endId="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1.Inputs[OLE DB Destination Input]"
+              name="Data Conversion Output"
+              startId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\DFT_Validate_And_Process_Sales.Paths[OLE DB Source Output]"
+              endId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Inputs[Conditional Split Input]"
+              name="OLE DB Source Output"
+              startId="Package\DFT_Validate_And_Process_Sales\OLE DB Source.Outputs[OLE DB Source Output]" />
+            <path
+              refId="Package\DFT_Validate_And_Process_Sales.Paths[RejectedSales]"
+              endId="Package\DFT_Validate_And_Process_Sales\Data Conversion 1.Inputs[Data Conversion Input]"
+              name="RejectedSales"
+              startId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[RejectedSales]" />
+            <path
+              refId="Package\DFT_Validate_And_Process_Sales.Paths[ValidSales]"
+              endId="Package\DFT_Validate_And_Process_Sales\Data Conversion.Inputs[Data Conversion Input]"
+              name="ValidSales"
+              startId="Package\DFT_Validate_And_Process_Sales\Conditional Split.Outputs[ValidSales]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\SQL_Clear_Previous_Sales_Data"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{5737C1D6-16C5-49C9-8C3F-F6835E4B31C7}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_Clear_Previous_Sales_Data"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{46926DDD-59B0-4E3F-A172-462CE38B7CC6}"
+          SQLTask:SqlStatementSource="DELETE FROM [dq].[RejectedSales];&#xA;DELETE FROM [stg].[Sales];&#xA;DELETE FROM [dbo].[Stg_Sales_Raw];" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{DB2C471F-B580-4515-AD16-4EA2779B39C5}"
+      DTS:From="Package\DFT_Load_Sales_To_RawStaging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\DFT_Validate_And_Process_Sales" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{1152006A-2E5E-4769-A24E-A2E71D000AFE}"
+      DTS:From="Package\SQL_Clear_Previous_Sales_Data"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\DFT_Load_Sales_To_RawStaging" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="239.2,41.6"
+          Id="Package\DFT_Load_Sales_To_RawStaging"
+          TopLeft="329.666648954982,99.0999993491173" />
+        <NodeLayout
+          Size="241.6,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales"
+          TopLeft="327.999984018505,172.433332381116" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="449.033316486744,140.699999349117">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,31.7333330319987"
+              Start="0,0"
+              End="0,24.2333330319987">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.2333330319987" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="236,41.6"
+          Id="Package\SQL_Clear_Previous_Sales_Data"
+          TopLeft="330.499985521039,11.7666670403215" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="448.88331723801,53.3666670403215">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,45.7333323087958"
+              Start="0,0"
+              End="0,38.2333323087958">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,38.2333323087958" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DFT_Load_Sales_To_RawStaging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="151.2,41.6"
+          Id="Package\DFT_Load_Sales_To_RawStaging\Flat File Source"
+          TopLeft="338.833315120804,18.4999999095996" />
+        <NodeLayout
+          Size="171.2,41.6"
+          Id="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination"
+          TopLeft="327.999984018505,269.499998372793" />
+        <NodeLayout
+          Size="152.8,41.6"
+          Id="Package\DFT_Load_Sales_To_RawStaging\Derived Column"
+          TopLeft="337.999985111257,106.233333050079" />
+        <EdgeLayout
+          Id="Package\DFT_Load_Sales_To_RawStaging.Paths[Flat File Source Output]"
+          TopLeft="414.41665011603,60.0999999095996">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,46.1333331404792"
+              Start="0,0"
+              End="0,38.6333331404792">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,38.6333331404792" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="156,41.6"
+          Id="Package\DFT_Load_Sales_To_RawStaging\Data Conversion"
+          TopLeft="336.333320174781,186.499999367197" />
+        <EdgeLayout
+          Id="Package\DFT_Load_Sales_To_RawStaging.Paths[Derived Column Output]"
+          TopLeft="414.366652643019,147.833333050079">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,38.6666663171184"
+              Start="0,0"
+              End="0,31.1666663171184">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,31.1666663171184" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT_Load_Sales_To_RawStaging.Paths[Data Conversion Output]"
+          TopLeft="413.966652096643,228.099999367197">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,41.399999005596"
+              Start="0,0"
+              End="0,33.899999005596">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.899999005596" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Load_Sales_To_RawStaging\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\DFT_Validate_And_Process_Sales">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="152,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales\OLE DB Source"
+          TopLeft="434.499993607402,30.499999627471" />
+        <NodeLayout
+          Size="153.6,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales\Conditional Split"
+          TopLeft="432.499994084239,149.499998301268" />
+        <EdgeLayout
+          Id="Package\DFT_Validate_And_Process_Sales.Paths[OLE DB Source Output]"
+          TopLeft="509.899993845821,72.099999627471">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,77.3999986737966"
+              Start="0,0"
+              End="0,69.8999986737966">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,69.8999986737966" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="156,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales\Data Conversion"
+          TopLeft="328.499996080995,232.499997511506" />
+        <EdgeLayout
+          Id="Package\DFT_Validate_And_Process_Sales.Paths[ValidSales]"
+          TopLeft="509.299994084239,191.099998301268">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-102.799998003244,41.3999992102385"
+              Start="0,0"
+              End="-102.799998003244,33.8999992102385">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,16.6999996051193" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,16.6999996051193"
+                    Point2="0,20.6999996051193"
+                    Point3="-4,20.6999996051193" />
+                  <mssgle:LineSegment
+                    End="-98.7999980032445,20.6999996051193" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-98.7999980032445,20.6999996051193"
+                    Point2="-102.799998003244,20.6999996051193"
+                    Point3="-102.799998003244,24.6999996051193" />
+                  <mssgle:LineSegment
+                    End="-102.799998003244,33.8999992102385" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-74.4057607203722,25.6999996051193,46.0115234375,9.7490234375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="171.2,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales\OLE DB Destination"
+          TopLeft="320.499997094274,334.499996885657" />
+        <EdgeLayout
+          Id="Package\DFT_Validate_And_Process_Sales.Paths[Data Conversion Output]"
+          TopLeft="406.299996587634,274.099997511506">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,60.3999993741512"
+              Start="0,0"
+              End="0,52.8999993741512">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.8999993741512" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="164,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales\Data Conversion 1"
+          TopLeft="545.499994188547,234.499998822808" />
+        <EdgeLayout
+          Id="Package\DFT_Validate_And_Process_Sales.Paths[RejectedSales]"
+          TopLeft="533.566660750906,191.099998301268">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="93.9333334376414,43.4000005215407"
+              Start="0,0"
+              End="93.9333334376414,35.9000005215407">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.6284538200897" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.6284538200897"
+                    Point2="0,17.6284538200897"
+                    Point3="4,17.6284538200897" />
+                  <mssgle:LineSegment
+                    End="89.9333334376414,17.6284538200897" />
+                  <mssgle:CubicBezierSegment
+                    Point1="89.9333334376414,17.6284538200897"
+                    Point2="93.9333334376414,17.6284538200897"
+                    Point3="93.9333334376414,21.6284538200897" />
+                  <mssgle:LineSegment
+                    End="93.9333334376414,35.9000005215407" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="15.8690885938207,22.6284538200897,62.19515625,11.6630859375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="180,41.6"
+          Id="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1"
+          TopLeft="550.499994561076,334.499997779727" />
+        <EdgeLayout
+          Id="Package\DFT_Validate_And_Process_Sales.Paths[Data Conversion Output1]"
+          TopLeft="627.499994188547,276.099998822808">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="13.000000372529,58.3999989569187"
+              Start="0,0"
+              End="13.000000372529,50.8999989569187">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.1999994784593" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,25.1999994784593"
+                    Point2="0,29.1999994784593"
+                    Point3="4,29.1999994784593" />
+                  <mssgle:LineSegment
+                    End="9.00000037252903,29.1999994784593" />
+                  <mssgle:CubicBezierSegment
+                    Point1="9.00000037252903,29.1999994784593"
+                    Point2="13.000000372529,29.1999994784593"
+                    Point3="13.000000372529,33.1999994784593" />
+                  <mssgle:LineSegment
+                    End="13.000000372529,50.8999989569187" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Validate_And_Process_Sales\OLE DB Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Validate_And_Process_Sales\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT_Validate_And_Process_Sales\OLE DB Destination 1">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
